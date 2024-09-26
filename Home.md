@@ -741,7 +741,7 @@ normal'><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span
 
 Các bước thực hiện | Trách nhiệm thực   hiện | Biểu mẫu | Xã Hòa Long
 -- | -- | -- | --
-B1: Kế hoạch Triển khai thực hiện Dự án đa dạng hóa sinh kế, mô hình giảm nghèo hỗ trợ phát triển sản xuất cộng đồng năm 2024 | UBND cấp huyện | Mẫu Kế hoạch |  
+B1: Kế hoạch Triển khai thực hiện Dự án đa dạng hóa sinh kế, mô hình giảm nghèo hỗ trợ phát triển sản xuất cộng đồng năm 2024 | UBND cấp huyện |[Mẫu Kế hoạch](https://docs.google.com/document/d/1z0OXU8ElW8XBgMD0nY_d9zDVGvQyG7dw/edit?usp=sharing&ouid=101691054932083968399&rtpof=true&sd=true) |  
 B2: Biên bản họp cộng đồng +   Danh sách hộ tham gia | UBND xã + BND ấp | Mẫu Danh sách    Mẫu Biên bản 01 | Danh sách bổ sung Số sổ Hộ nghèo, Cột ghi chú chọn thành viên làm kinh tế giỏi.
 B4: Quyết định thành lập Tổ cộng đồng | UBND cấp xã | Mẫu Quyết định | Bổ sung
 B5: Dự án, phương án hỗ trợ phát triển sản xuất cộng đồng    B6: Đơn đề nghị về việc hỗ trợ dự án, phương án phát triển sản xuất cộng đồng | Cộng đồng đề xuất | Mẫu Dự án 2    Đơn đề nghị | Dự án điều chỉnh lại mức đối ứng 40%/tổng chi phí, danh thu, lợi nhuận     - Bổ sung đơn
@@ -784,7 +784,7 @@ B9: Quy chế hoạt động Ban quản lý dự án của UBND xã
 B10: Công văn của UBND xã trình UBND huyện thẩm định dự án 	UBND xã 
  	[Mẫu QĐ BQL](https://docs.google.com/document/d/1CVFi6rDswHBUgKo0qPdDikyYfYWOCzE2/edit?usp=sharing&ouid=101691054932083968399&rtpof=true&sd=true) 
 Mẫu Quy  chế 
-[Mẫu Công văn](https://docs.google.com/document/d/1asxQdkHWroKgQmf569oq1H2AUrr-9oJ4/edit?usp=sharing&ouid=101691054932083968399&rtpof=true&sd=true) 
+[Mẫu Công văn](https://docs.google.com/document/d/1asxQdkHWroKgQmf569oq1H2AUrr-9oJ4/edit?usp=sharing&ouid=101691054932083968399&rtpof=true&sd=true)
 Bổ sung QĐ ban QL 
 BS Quyết định Qy chế phân công 
 Công văn xã đề gnhị thẩm định 
